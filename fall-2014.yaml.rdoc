@@ -1,3 +1,4 @@
+```
 # HS Hackathons Fall 2015 Events
 # This is for events happening between September-December 2015
 # Keep logo and cover blank for now.
@@ -12,3 +13,15 @@
   logo:
   cover: 
   attendees: 2000
+- name: CodeDay
+  description: "Join students in 36 cities nationwide, and build something awesome in 24 hours!"
+  start: 2015-11-07
+  end: 2015-11-08
+  deadline: 2015-11-07
+  location: Nationwide
+  school: 
+  url: http://codeday.org/
+  logo:
+  cover: 
+  attendees:
+```

@@ -1,5 +1,7 @@
-HS Hackathons Fall 2015 Events
-This is for events happening between September-December 2015
+HS Hackathons Fall 2015 Events.
+
+This is for events happening between September-December 2015.
+
 Keep logo and cover blank for now.
 ```
 - name: PennApps
@@ -7,8 +9,8 @@ Keep logo and cover blank for now.
   start: 2015-09-04
   end: 2015-09-06
   deadline: 2015-07-01
-  location: Philadelphia
-  school: University of Pennsylvania
+  location: Wells Fargo Center
+  city: Philadelphia
   url: http://pennapps.com/
   logo:
   cover: 
@@ -19,7 +21,7 @@ Keep logo and cover blank for now.
   end: 2015-11-08
   deadline: 2015-11-07
   location: Nationwide
-  school: 
+  city: 
   url: http://codeday.org/
   logo:
   cover: 

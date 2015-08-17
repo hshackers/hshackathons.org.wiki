@@ -1,7 +1,7 @@
+HS Hackathons Fall 2015 Events
+This is for events happening between September-December 2015
+Keep logo and cover blank for now.
 ```
-# HS Hackathons Fall 2015 Events
-# This is for events happening between September-December 2015
-# Keep logo and cover blank for now.
 - name: PennApps
   description: "Hosted at the nation's first university, PennApps is the original college hackathon. Come join us to learn something new, build an app, or start a company. Let's continue to make history together."
   start: 2015-09-04
